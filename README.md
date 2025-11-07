@@ -1,7 +1,3 @@
-Elbette! İşte senin Prototype4_and_Challenge4 reposuna uygun, kısa ve sade İngilizce bir README.md:
-
-⸻
-
 Prototype 4 & Challenge 4
 
 This Unity project is part of the Unity Junior Programmer Pathway, covering enemy wave spawning, power-ups, and basic physics-based gameplay.
@@ -39,6 +35,3 @@ Notes
 	•	Prefabs and GameObjects are essential for correct spawning and interactions.
 	•	For WebGL builds, enable compression and data caching for smoother loading.
 
-⸻
-
-İstersen bunu GitHub’a uygun formatta (örneğin emoji başlıklar veya badge’lerle) zenginleştirebilirim. İster misin onu da ekleyeyim?
